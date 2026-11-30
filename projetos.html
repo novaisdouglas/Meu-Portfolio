@@ -3,55 +3,100 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Douglas Novais | Portfólio de Engenharia de Software</title>
-    <meta name="description" content="Portfólio acadêmico e profissional de Douglas Novais, estudante de Engenharia de Software. Conheça meus projetos.">
-    
+    <title>Projetos | Douglas Novais — Engenharia de Software</title>
+    <meta name="description" content="Conheça os sistemas web, APIs e landing pages desenvolvidos por mim.">
     <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
 
     <header>
         <div class="logo">
-            <h2>Douglas Novais</h2>
+            <a href="index.html" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #f8fafc; font-weight: 700; font-size: 1.3rem;">
+                <span style="background: linear-gradient(135deg, #0284c7, #38bdf8); color: #fff; width: 34px; height: 34px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.95rem; font-weight: 800; box-shadow: 0 2px 10px rgba(14, 165, 233, 0.35);">
+                    DN
+                </span>
+                <span>Douglas <span style="color: #38bdf8;">Novais</span></span>
+            </a>
         </div>
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="sobre.html">Sobre Mim</a></li>
                 <li><a href="projetos.html" class="active">Projetos</a></li>
+                <li><a href="sobre.html">Sobre Mim</a></li>
                 <li><a href="contato.html">Contato</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-    <section class="projetos-secao">
-        <h1>Meus Projetos</h1>
-        <p>Confira abaixo os principais projetos desenvolvidos durante os meus estudos. Clique nos títulos para acessar os repositórios no GitHub:</p>
-        
-        <div class="container-projetos">
-            <div class="card-projeto">
-                <img src="img/netlura.png" alt="Tela do projeto Netlura clone da Netflix" style="width: 100%; height: 150px; object-fit: cover; border-radius: 4px; margin-bottom: 15px;">
-                <h3>
-                    <a href="https://github.com/Duls-debug/Netlura/tree/master" target="_blank" style="color: #2c3e50; text-decoration: none; border-bottom: 2px solid #3498db; display: inline-block;">
-                        Netlura <span style="font-size: 0.8rem; color: #3498db;">➔</span>
-                    </a>
-                </h3>
-                <p style="margin-top: 10px;">Interface inspirada na Netflix criada na Imersão Alura. Desenvolvida usando IA e engenharia de prompt para otimização das tags e estilização.</p>
-            </div>
+        <section class="projetos-secao">
+            <h1>Projetos em Destaque</h1>
+            <p>Aplicações desenvolvidas com foco em resolução de problemas reais, performance e experiência do usuário:</p>
+            
+            <div class="container-projetos">
+                <!-- PROJETO 1: SISTEMA DE AGENDAMENTOS EM PRODUÇÃO -->
+                <div class="card-projeto">
+                    <div class="card-topo">
+                        <span class="tag-projeto">Aplicação Web • Ativo</span>
+                    </div>
+                    <video src="videos/agendamento.mp4" poster="img/agendamento.png" autoplay loop muted playsinline></video>
+                    <h3>Sistema de Agendamento & Gestão</h3>
+                    <p>Plataforma completa que substituiu o agendamento manual via WhatsApp. Conta com reserva online para clientes, painel administrativo protegido, controle de folgas/horários e rastreamento de conversões.</p>
+                    <div class="tech-mini">
+                        <span>Java</span>
+                        <span>Spring Boot</span>
+                        <span>JavaScript</span>
+                        <span>GA4</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://sistema-agendamento-studio.onrender.com/" target="_blank" class="btn-card">Ver Online ↗</a>
+                        <a href="https://github.com/novaisdouglas/sistema-agendamento-studio" target="_blank" class="btn-card-outline">GitHub</a>
+                    </div>
+                </div>
 
-            <div class="card-projeto">
-                <img src="img/biblioteca.jpeg" alt="Representação do sistema de biblioteca em C" style="width: 100%; height: 150px; object-fit: cover; border-radius: 4px; margin-bottom: 15px;">
-                <h3>
-                    <a href="https://github.com/Duls-debug/Progeto-biblioteca.c" target="_blank" style="color: #2c3e50; text-decoration: none; border-bottom: 2px solid #3498db; display: inline-block;">
-                        Sistema de Biblioteca <span style="font-size: 0.8rem; color: #3498db;">➔</span>
-                    </a>
-                </h3>
-                <p style="margin-top: 10px;">Gerenciador de acervos desenvolvido em C. Aplicação prática de registros (structs), vetores estáticos, ordenação de dados e persistência em arquivos binários.</p>
+                <!-- PROJETO 2: LANDING PAGE COMERCIAL -->
+                <div class="card-projeto">
+                    <div class="card-topo">
+                        <span class="tag-projeto">Front-End • Freelance</span>
+                    </div>
+                    <video src="videos/landing-personal.mp4" poster="img/landing-personal.png" autoplay loop muted playsinline></video>
+                    <h3>Landing Page — Consultoria Fitness</h3>
+                    <p>Página de alta conversão desenvolvida para captação de alunos de personal trainer. Inclui carrossel interativo de resultados (antes e depois), prova social com depoimentos e métricas no Google Analytics.</p>
+                    <div class="tech-mini">
+                        <span>HTML5</span>
+                        <span>CSS3 Responsivo</span>
+                        <span>JavaScript</span>
+                        <span>Vercel</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://projeto-evo-seven.vercel.app/" target="_blank" class="btn-card">Ver Online ↗</a>
+                        <a href="https://github.com/novaisdouglas/projeto-evo" target="_blank" class="btn-card-outline">GitHub</a>
+                    </div>
+                </div>
+
+                <!-- PROJETO 3: BASE ESTRUTURADA EM C -->
+                <div class="card-projeto">
+                    <div class="card-topo">
+                        <span class="tag-projeto">Engenharia de Software</span>
+                    </div>
+                    <img src="img/biblioteca.jpeg" alt="Sistema de Biblioteca em Linguagem C">
+                    <h3>Sistema de Gestão de Biblioteca</h3>
+                    <p>Gerenciador de acervos desenvolvido em C puro. Implementação de estruturas de dados (structs), algoritmos de ordenação e persistência de registros em arquivos binários.</p>
+                    <div class="tech-mini">
+                        <span>Linguagem C</span>
+                        <span>Estruturas de Dados</span>
+                        <span>Arquivos Binários</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/Duls-debug/Progeto-biblioteca.c" target="_blank" class="btn-card-outline">Código no GitHub ↗</a>
+                    </div>
+                </div>
+
+
+
             </div>
-        </div>
-    </section>
-</main>
+        </section>
+    </main>
 
     <footer>
         <p>&copy; 2026 Douglas Novais. Todos os direitos reservados.</p>

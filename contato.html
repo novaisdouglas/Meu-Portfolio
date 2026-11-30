@@ -3,22 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Douglas Novais | Portfólio de Engenharia de Software</title>
-    <meta name="description" content="Portfólio acadêmico e profissional de Douglas Novais, estudante de Engenharia de Software. Conheça meus projetos.">
-    
+    <title>Contato | Douglas Novais — Engenharia de Software</title>
+    <meta name="description" content="Entre em contato para orçamentos de sites, sistemas web ou oportunidades na área de tecnologia.">
     <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
 
     <header>
         <div class="logo">
-            <h2>Douglas Novais</h2>
+            <a href="index.html" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #f8fafc; font-weight: 700; font-size: 1.3rem;">
+                <span style="background: linear-gradient(135deg, #0284c7, #38bdf8); color: #fff; width: 34px; height: 34px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.95rem; font-weight: 800; box-shadow: 0 2px 10px rgba(14, 165, 233, 0.35);">
+                    DN
+                </span>
+                <span>Douglas <span style="color: #38bdf8;">Novais</span></span>
+            </a>
         </div>
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="sobre.html">Sobre Mim</a></li>
                 <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="sobre.html">Sobre Mim</a></li>
                 <li><a href="contato.html" class="active">Contato</a></li>
             </ul>
         </nav>
@@ -26,25 +30,34 @@
 
     <main>
         <section class="contato-secao">
-            <h1>Entre em Contato</h1>
-            <p>Preencha os campos abaixo para enviar uma mensagem diretamente para mim.</p>
+            <h1>Vamos Conversar</h1>
+            <p>Precisa de um sistema web, uma landing page profissional ou quer conversar sobre oportunidades de desenvolvimento? Me chame diretamente ou envie uma mensagem abaixo.</p>
+
+            <div class="canais-diretos">
+                <a href="https://wa.me/5544998192971?text=Ol%C3%A1%20Douglas!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" class="btn btn-whatsapp">
+                    Chamar no WhatsApp
+                </a>
+                <a href="https://github.com/novaisdouglas" target="_blank" class="btn btn-secundario">
+                    GitHub (@novaisdouglas)
+                </a>
+            </div>
             
             <form id="formContato" action="https://api.web3forms.com/submit" method="POST">
-
-            <input type="hidden" name="access_key" value="3eb4d55d-9524-46ae-ab20-7e1be165bc63">
+                <input type="hidden" name="access_key" value="3eb4d55d-9524-46ae-ab20-7e1be165bc63">
+                
                 <div class="campo">
                     <label for="nome">Nome:</label>
-                    <input type="text" id="nome" name="nome">
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome ou empresa">
                 </div>
                 
                 <div class="campo">
                     <label for="email">E-mail:</label>
-                    <input type="text" id="email" name="email">
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
                 </div>
                 
                 <div class="campo">
                     <label for="mensagem">Mensagem:</label>
-                    <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte brevemente sobre o seu projeto ou proposta..."></textarea>
                 </div>
                 
                 <button type="submit" class="btn">Enviar Mensagem</button>
